@@ -749,3 +749,8 @@ bdi.ltr.nw{white-space:nowrap}   /* a short formula never splits across lines */
   .vid-title{font-size:1.1rem}
   .vid-nav .btn{padding-inline:.6rem}
 }
+
+/* Shosh (the video presenter) waving hello in the video promo card, between the text and the button */
+.vid-promo .shosh-wave{flex:none;width:84px;height:84px;margin-inline-start:auto;margin-block:-.4rem}
+.vid-promo .shosh-wave + .go{margin-inline-start:0}
+@media(max-width:560px){ .vid-promo .shosh-wave{width:64px;height:64px;margin-block:-.2rem} }
